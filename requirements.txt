@@ -1,0 +1,18 @@
+# 辩论系统依赖
+
+# 核心依赖
+python>=3.8
+sqlite3>=3.0
+
+# 异步支持
+asyncio>=3.4
+
+# 数据处理
+pyyaml>=6.0
+python-dateutil>=2.8
+
+# OpenClaw集成（假设OpenClaw已安装）
+# openclaw>=1.0.0
+
+# 飞书集成（如果需要独立部署）
+# lark>=1.0.0

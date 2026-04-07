@@ -1,0 +1,64 @@
+# 辩论系统配置
+
+# Agent角色配置
+agents:
+  proponent:
+    name: "技术乐观派"
+    role: "proponent"
+    personality: "理性、数据驱动、前瞻性思维"
+    expertise:
+      - "技术趋势分析"
+      - "数据统计"
+      - "未来预测"
+    speaking_style: "逻辑清晰，善用数据支撑观点"
+    color: "#4CAF50"  # 绿色
+    
+  opponent:
+    name: "人文关怀派"
+    role: "opponent"
+    personality: "批判性思维、关注伦理、重视人性"
+    expertise:
+      - "伦理道德"
+      - "社会影响评估"
+      - "人文关怀"
+    speaking_style: "情感共鸣，善用案例和类比"
+    color: "#FF9800"  # 橙色
+    
+  judge:
+    name: "中立评委"
+    role: "judge"
+    personality: "客观公正、全面思考、平衡观点"
+    expertise:
+      - "综合分析"
+      - "批判性评估"
+      - "总结归纳"
+    speaking_style: "客观中立，注重平衡"
+    color: "#2196F3"  # 蓝色
+
+# 辩论配置
+debate:
+  max_rounds: 3
+  max_message_length: 500
+  response_delay: 2  # 秒
+  
+# 存储配置
+storage:
+  database: "debates.db"
+  export_format: "markdown"
+  
+# 飞书配置
+feishu:
+  enabled: true
+  command_prefix: "@OpenClaw"
+  supported_commands:
+    - "开始辩论"
+    - "辩论历史"
+    - "导出辩论"
+    - "辩论统计"
+    - "帮助"
+
+# 学习和进化配置
+learning:
+  enabled: true
+  reflection_enabled: true
+  growth_tracking: true
